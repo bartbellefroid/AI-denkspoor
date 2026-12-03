@@ -1,6 +1,6 @@
 # Turing Station Denkspoor
 
-Theorieën, wetten en effecten die in de Nederlandse AI-podcast Turing Station (Bart Mol, Bert Slagter en Peter Slagter) worden aangehaald. Stand: 26 november 2026, t/m aflevering 23 (afleveringen 2, 4, 14 en 16-19 nog niet verwerkt).
+Theorieën, wetten en effecten die in de Nederlandse AI-podcast Turing Station (Bart Mol, Bert Slagter en Peter Slagter) worden aangehaald. Stand: 3 december 2026, t/m aflevering 24 (afleveringen 2, 4, 14 en 16-19 nog niet verwerkt).
 
 Bron: transcripts van Turing Station. Stations met "nog niet nagelezen" zijn alleen via een zoekresultaat gevonden.
 
@@ -81,7 +81,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Sluisdeuren van productiviteit
 
 - Denker of bron: Bert Slagter, op basis van DNB
-- Afleveringen: #20 (00:09:46)
+- Afleveringen: #20 (00:09:46), #24 (01:49:49)
 - Genoemd door: Bert
 
 **Kern.** Productiviteitswinst van AI stroomt pas als alle voorwaarden tegelijk vervuld zijn. Eén dichte sluis houdt al het water tegen. Bert onderscheidt tien sluizen op drie niveaus: individu, bedrijf en economie.
@@ -181,7 +181,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### De digitale atoombom
 
 - Denker of bron: Analogie met nucleaire afschrikking
-- Afleveringen: #13 (01:02:59), #22 (00:47:48)
+- Afleveringen: #13 (01:02:59), #22 (00:47:48), #24 (01:51:59)
 - Genoemd door: Peter
 
 **Kern.** Bij kernwapens stopten bestaan, testen en zelfs gebruik de wapenwedloop niet. Pas toen de rivalen allemaal geloofwaardige wapens hadden en wederzijdse vernietiging begrepen, kwamen er afspraken en een evenwicht.
@@ -335,7 +335,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Meat proxy
 
 - Denker of bron: Term uit de AI-wereld (X/Twitter)
-- Afleveringen: #22 (01:11:36), #23 (01:36:32)
+- Afleveringen: #22 (01:11:36), #23 (01:36:32), #24 (00:04:10)
 - Genoemd door: Bart en Peter
 
 **Kern.** Een meat proxy is een mens die alleen nog doorgeeft: de output van een AI gaat ongelezen de wereld in, en wat terugkomt gaat weer de AI in. Eigenlijk praten AI's dan met elkaar, met een mens als tussenstation.
@@ -359,6 +359,34 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Bestaande apps vroegen 30 per maand, Barts concurrent 7. Bart vraagt zich af of hij naar 5, 1 of een eenmalige betaling moet. Bert: 'Steek de penny gap over en ga naar gratis.' Bart concludeert dat je wat je met AI maakt niet meer kunt waarderen tegen de economie van gisteren, toen maar een paar mensen het konden.
 
 **Denkvraag.** Wat aan jouw werk is niet in een middag na te bouwen, en waar ligt dus je waarde?
+
+### Alarmmoeheid
+
+- Denker of bron: Fabel van de jongen die wolf riep (niet genoemd)
+- Afleveringen: #24 (01:13:48)
+- Genoemd door: Bert en Bart
+
+**Kern.** Wie vaak alarm slaat over iets dat achteraf meevalt, leert mensen het alarm te negeren. Dan wordt een echte waarschuwing later niet meer serieus genomen. Dat het deze keer loos alarm was, betekent niet dat het risico weg is.
+
+**Beeld.** Een brandalarm dat zo vaak zonder reden afgaat dat niemand nog opstaat als het echt brandt.
+
+**In de podcast.** Na de RSA-paniek, aangewakkerd door een 'HOLY SHIT'-blog van Scott Aaronson, een tweet zonder context van een Anthropic-engineer en een reactie van Elon Musk, vindt Bart de communicatie gebrekkig. Bert noemt het 'kwaadaardig': 'je conditioneert bedrijven op: wij roepen paniek, maar het is elke keer niks.' Toch moet iedere organisatie zich voorbereiden op een echte doorbraak in de cryptografie die ze gebruikt.
+
+**Denkvraag.** Welke waarschuwing in jouw organisatie wordt inmiddels genegeerd omdat hij te vaak loos bleek?
+
+### Effectief altruïsme
+
+- Denker of bron: Beweging in Silicon Valley (Peter Singer, William MacAskill; niet genoemd)
+- Afleveringen: #24 (01:11:15)
+- Genoemd door: Bart
+
+**Kern.** Effectief altruïsme probeert zo veel mogelijk goed te doen door nuchter te rekenen: geef liever aan malarianetten dan aan één zwerver. Doorgeredeneerd kan het ook leiden tot 'nu niets geven, eerst rijk worden om later meer te geven'. Puur rationeel denken kan in de echte wereld ontsporen.
+
+**Beeld.** Een spreadsheet die uitrekent welke goede daad het meeste oplevert.
+
+**In de podcast.** Bart noemt het als achtergrond van veel AI-mensen in Silicon Valley, en waarschuwt dat het bij FTX uitliep op een faillissement waarbij niets werd gegeven en veel geld verdween. Hij vraagt zich af of zeer rationele, introverte techmensen inschatten hoe de rest van de samenleving reageert op hun communicatie. Leopold Aschenbrenner werkte ook bij het FTX Future Fund.
+
+**Denkvraag.** Waar in jouw werk levert een puur rationele afweging een uitkomst op die mensen niet accepteren?
 
 ## Lijn: Technologie & tempo
 
@@ -477,7 +505,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Recursieve zelfverbetering (RSI)
 
 - Denker of bron: Begrip uit AI-veiligheidsonderzoek; METR-onderzoek bij Anthropic
-- Afleveringen: #21 (00:12:36), #22 (00:47:48)
+- Afleveringen: #21 (00:12:36), #22 (00:47:48), #24 (01:39:13)
 - Genoemd door: Bert
 
 **Kern.** Als AI helpt om betere AI te bouwen, wordt de tijd tussen verdubbelingen in vaardigheid korter. Eén knik in de groeicurve is nog geen RSI. Daarvoor moet de versnelling zichzelf blijven versterken (compounding), waardoor de curve steeds steiler wordt.
@@ -519,7 +547,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Grillige intelligentie (jagged intelligence)
 
 - Denker of bron: Andrej Karpathy (2024)
-- Afleveringen: #23 (00:58:03)
+- Afleveringen: #23 (00:58:03), #24 (00:10:02)
 - Genoemd door: Bert
 
 **Kern.** AI is op sommige gebieden bovenmenselijk en op andere zo onhandig als een kleuter. De rand van wat AI kan is gekarteld, niet rond. Opvallende voorbeelden (strawberry, 9.11 of 9.9) raken achterhaald, maar de grilligheid blijft en schuift gewoon op.
@@ -557,6 +585,34 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** OpenAI koppelde lagere perplexity (minder verrassing over de volgende token) aan nieuwe vaardigheden: vloeiend gesprek, eerst denken, programmeren onder 0.88, cybersecurity onder 0.83. Perplexity kan niet naar nul door conditionele entropie. Een Sinterklaasgedicht is lastig omdat 'is dit geestig, loopt het lekker?' moeilijk te beoordelen is. Bert raadt aan het model expliciete criteria te geven en te laten doorgaan tot het eraan voldoet.
 
 **Denkvraag.** Hoe beoordeel jij of iets 'goed genoeg' is, en kun je dat uitschrijven als criteria voor een AI?
+
+### Eerst wiskunde, dan code, dan kenniswerk
+
+- Denker of bron: Leopold Aschenbrenner (Situational Awareness LP, Letter 5)
+- Afleveringen: #24 (01:46:32)
+- Genoemd door: Bert
+
+**Kern.** AI-vooruitgang volgt volgens Aschenbrenner een vast patroon: eerst wiskunde, zes tot negen maanden later programmeren, en twaalf tot achttien maanden daarna ander kenniswerk. Elk domein doorloopt dezelfde treden: helpt met stukjes, doet het meeste van een taak, werkt uren zelfstandig, is beter dan de meeste mensen.
+
+**Beeld.** Een getijde dat eerst de hoge rotsen bereikt, daarna het strand en tot slot het hele land.
+
+**In de podcast.** Bert bespreekt Aschenbrenners nieuwe beleggersbrief. Wiskunde heeft alle treden doorlopen, programmeren zit aan de top, algemeen kenniswerk is net bij 'uren zelfstandig werken'. Hij voorspelt voor 2027 drie jaar vooruitgang in één jaar, recursieve zelfverbetering en zwermen agents als 'virtuele afdelingen' (HPMA). Bert vindt het verfrissend bullish, maar de conclusie dat vooral Anthropic de waarde vangt arbitrair: het is 60% van Aschenbrenners fonds.
+
+**Denkvraag.** Op welke trede staat AI nu in jouw vakgebied, en wanneer verwacht je de volgende?
+
+### Galactisch algoritme
+
+- Denker of bron: Begrip uit de complexiteitstheorie (galactic algorithms)
+- Afleveringen: #24 (01:07:04)
+- Genoemd door: Bert
+
+**Kern.** Een galactisch algoritme schaalt in theorie beter, maar heeft zoveel voorbereidend werk nodig dat het in de praktijk langzamer of onbruikbaar is. Een doorbraak op papier is dus nog geen doorbraak in de echte wereld.
+
+**Beeld.** Een snelweg die sneller is dan de binnenweg, maar pas na honderd jaar bouwen open gaat.
+
+**In de podcast.** Bert: het resultaat van Anthropic op het roosteralgoritme was galactisch, ging over een weinig gebruikt algoritme en vereiste een quantumcomputer die nog niet bestaat. Ook veel van de wiskundedoorbraken van OpenAI waren van dit type. Volgens Bert stond de paniek in geen verhouding tot wat er werkelijk gevonden was.
+
+**Denkvraag.** Welke 'doorbraak' in jouw vakgebied werkt in theorie, maar is in de praktijk (nog) niet te gebruiken?
 
 ## Lijn: Logica & geschiedenis
 
@@ -699,3 +755,17 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Bert citeert Minsky: 'we zijn ons het minst bewust van wat ons brein het beste doet.' Dieren zijn op onderdelen ook beter: chimpansees met geflitste cijfers, duiven bij het driedeurenprobleem, honden met ruiken. Bart vindt dat menselijke grilligheid voorspelbaarder is: een goede tekstschrijver levert elke week ongeveer dezelfde kwaliteit.
 
 **Denkvraag.** Welke vaardigheid van jezelf vind je zo vanzelfsprekend dat je hem nooit als 'intelligent' zou benoemen?
+
+### Eenrichtingsfunctie: makkelijk heen, moeilijk terug
+
+- Denker of bron: Asymmetrische cryptografie (RSA); Peter Shor (algoritme van Shor)
+- Afleveringen: #24 (00:50:19)
+- Genoemd door: Bert
+
+**Kern.** Asymmetrische cryptografie rust op een wiskundige functie die de ene kant op makkelijk is en de andere kant op extreem veel rekenwerk kost. Bij RSA: twee grote priemgetallen vermenigvuldigen is simpel, het product weer ontbinden niet. Het is geen bewijs dat terugrekenen onmogelijk is, alleen een aanname dat het praktisch onhaalbaar is.
+
+**Beeld.** Een hangslot dat iedereen kan dichtklikken, maar dat alleen open gaat met jouw sleutel.
+
+**In de podcast.** Na geruchten dat AI RSA-2048 had gekraakt legt Bert uit hoe het werkt: geheimhouden en bewijzen wie je bent. Door slimme 'getallenzeven' is de effectieve sterkte van RSA-2048 maar 110 bits. Het algoritme van Shor kan het op een (nog niet bestaande) grote quantumcomputer. Anthropic had uiteindelijk niets aan RSA gedaan, maar een zwakte gevonden in een weinig gebruikt, op roosters gebaseerd algoritme.
+
+**Denkvraag.** Op welke 'praktisch onmogelijk'-aanname rust de beveiliging van jouw product, en wat is je plan als die wegvalt?

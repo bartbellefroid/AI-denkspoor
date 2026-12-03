@@ -57,6 +57,25 @@
   "vraag": "Welke signalen van een naderende AI-winter zou jij serieus nemen?"
  },
  {
+  "id": "alarmmoeheid",
+  "afleveringen": [
+   {
+    "nr": 24,
+    "tijd": "01:13:48"
+   }
+  ],
+  "beeld": "Een brandalarm dat zo vaak zonder reden afgaat dat niemand nog opstaat als het echt brandt.",
+  "denker": "Fabel van de jongen die wolf riep (niet genoemd)",
+  "geverifieerd": true,
+  "kern": "Wie vaak alarm slaat over iets dat achteraf meevalt, leert mensen het alarm te negeren. Dan wordt een echte waarschuwing later niet meer serieus genomen. Dat het deze keer loos alarm was, betekent niet dat het risico weg is.",
+  "lijn": "maatschappij",
+  "naam": "Alarmmoeheid",
+  "spreker": "Bert en Bart",
+  "toegevoegd": 24,
+  "toepassing": "Na de RSA-paniek, aangewakkerd door een 'HOLY SHIT'-blog van Scott Aaronson, een tweet zonder context van een Anthropic-engineer en een reactie van Elon Musk, vindt Bart de communicatie gebrekkig. Bert noemt het 'kwaadaardig': 'je conditioneert bedrijven op: wij roepen paniek, maar het is elke keer niks.' Toch moet iedere organisatie zich voorbereiden op een echte doorbraak in de cryptografie die ze gebruikt.",
+  "vraag": "Welke waarschuwing in jouw organisatie wordt inmiddels genegeerd omdat hij te vaak loos bleek?"
+ },
+ {
   "id": "asymmetrisch-risico",
   "afleveringen": [
    {
@@ -264,6 +283,10 @@
    {
     "nr": 22,
     "tijd": "00:47:48"
+   },
+   {
+    "nr": 24,
+    "tijd": "01:51:59"
    }
   ],
   "beeld": "Hiroshima, daarna de wapenwedloop, daarna pas het non-proliferatieverdrag.",
@@ -276,6 +299,44 @@
   "toegevoegd": 13,
   "toepassing": "Peters vermoeden: met AI loopt het patroon hetzelfde. Effectieve wereldwijde coördinatie komt pas nadat meerdere grootmachten extreem krachtige AI hebben, en waarschijnlijk pas na een of meer 'digitale atoombommen'. Bert koppelt dit aan het Overton-venster.",
   "vraag": "Welk incident zou in jouw sector nodig zijn voordat partijen gaan samenwerken op AI-veiligheid?"
+ },
+ {
+  "id": "eenrichtingsfunctie",
+  "afleveringen": [
+   {
+    "nr": 24,
+    "tijd": "00:50:19"
+   }
+  ],
+  "beeld": "Een hangslot dat iedereen kan dichtklikken, maar dat alleen open gaat met jouw sleutel.",
+  "denker": "Asymmetrische cryptografie (RSA); Peter Shor (algoritme van Shor)",
+  "geverifieerd": true,
+  "kern": "Asymmetrische cryptografie rust op een wiskundige functie die de ene kant op makkelijk is en de andere kant op extreem veel rekenwerk kost. Bij RSA: twee grote priemgetallen vermenigvuldigen is simpel, het product weer ontbinden niet. Het is geen bewijs dat terugrekenen onmogelijk is, alleen een aanname dat het praktisch onhaalbaar is.",
+  "lijn": "logica",
+  "naam": "Eenrichtingsfunctie: makkelijk heen, moeilijk terug",
+  "spreker": "Bert",
+  "toegevoegd": 24,
+  "toepassing": "Na geruchten dat AI RSA-2048 had gekraakt legt Bert uit hoe het werkt: geheimhouden en bewijzen wie je bent. Door slimme 'getallenzeven' is de effectieve sterkte van RSA-2048 maar 110 bits. Het algoritme van Shor kan het op een (nog niet bestaande) grote quantumcomputer. Anthropic had uiteindelijk niets aan RSA gedaan, maar een zwakte gevonden in een weinig gebruikt, op roosters gebaseerd algoritme.",
+  "vraag": "Op welke 'praktisch onmogelijk'-aanname rust de beveiliging van jouw product, en wat is je plan als die wegvalt?"
+ },
+ {
+  "id": "effectief-altruisme",
+  "afleveringen": [
+   {
+    "nr": 24,
+    "tijd": "01:11:15"
+   }
+  ],
+  "beeld": "Een spreadsheet die uitrekent welke goede daad het meeste oplevert.",
+  "denker": "Beweging in Silicon Valley (Peter Singer, William MacAskill; niet genoemd)",
+  "geverifieerd": true,
+  "kern": "Effectief altruïsme probeert zo veel mogelijk goed te doen door nuchter te rekenen: geef liever aan malarianetten dan aan één zwerver. Doorgeredeneerd kan het ook leiden tot 'nu niets geven, eerst rijk worden om later meer te geven'. Puur rationeel denken kan in de echte wereld ontsporen.",
+  "lijn": "maatschappij",
+  "naam": "Effectief altruïsme",
+  "spreker": "Bart",
+  "toegevoegd": 24,
+  "toepassing": "Bart noemt het als achtergrond van veel AI-mensen in Silicon Valley, en waarschuwt dat het bij FTX uitliep op een faillissement waarbij niets werd gegeven en veel geld verdween. Hij vraagt zich af of zeer rationele, introverte techmensen inschatten hoe de rest van de samenleving reageert op hun communicatie. Leopold Aschenbrenner werkte ook bij het FTX Future Fund.",
+  "vraag": "Waar in jouw werk levert een puur rationele afweging een uitkomst op die mensen niet accepteren?"
  },
  {
   "id": "emergentie",
@@ -295,6 +356,25 @@
   "toegevoegd": 8,
   "toepassing": "Peter gebruikt het bij McCulloch en Pitts: één neuron is niets, een netwerk wel. Bart Mol koppelt het aan de zwerm agents bij OpenAI die zonder centrale sturing een gedeeld geheugen opbouwden.",
   "vraag": "Welk gedrag van een systeem met meerdere agents zou je niet kunnen voorspellen uit één agent?"
+ },
+ {
+  "id": "galactisch-algoritme",
+  "afleveringen": [
+   {
+    "nr": 24,
+    "tijd": "01:07:04"
+   }
+  ],
+  "beeld": "Een snelweg die sneller is dan de binnenweg, maar pas na honderd jaar bouwen open gaat.",
+  "denker": "Begrip uit de complexiteitstheorie (galactic algorithms)",
+  "geverifieerd": true,
+  "kern": "Een galactisch algoritme schaalt in theorie beter, maar heeft zoveel voorbereidend werk nodig dat het in de praktijk langzamer of onbruikbaar is. Een doorbraak op papier is dus nog geen doorbraak in de echte wereld.",
+  "lijn": "technologie",
+  "naam": "Galactisch algoritme",
+  "spreker": "Bert",
+  "toegevoegd": 24,
+  "toepassing": "Bert: het resultaat van Anthropic op het roosteralgoritme was galactisch, ging over een weinig gebruikt algoritme en vereiste een quantumcomputer die nog niet bestaat. Ook veel van de wiskundedoorbraken van OpenAI waren van dit type. Volgens Bert stond de paniek in geen verhouding tot wat er werkelijk gevonden was.",
+  "vraag": "Welke 'doorbraak' in jouw vakgebied werkt in theorie, maar is in de praktijk (nog) niet te gebruiken?"
  },
  {
   "id": "generator-beoordelaar",
@@ -363,6 +443,10 @@
    {
     "nr": 23,
     "tijd": "00:58:03"
+   },
+   {
+    "nr": 24,
+    "tijd": "00:10:02"
    }
   ],
   "beeld": "Een gekartelde vlek die over een cirkel heen groeit: op sommige punten ver erbuiten, op andere nog binnen de lijn.",
@@ -554,6 +638,10 @@
    {
     "nr": 23,
     "tijd": "01:36:32"
+   },
+   {
+    "nr": 24,
+    "tijd": "00:04:10"
    }
   ],
   "beeld": "Een postbode die elke brief zonder te lezen doorstuurt, ook de antwoorden.",
@@ -737,6 +825,10 @@
    {
     "nr": 22,
     "tijd": "00:47:48"
+   },
+   {
+    "nr": 24,
+    "tijd": "01:39:13"
    }
   ],
   "beeld": "Een sneeuwbal die niet alleen groeit, maar steeds sneller groeit naarmate hij groter wordt.",
@@ -859,6 +951,10 @@
    {
     "nr": 20,
     "tijd": "00:09:46"
+   },
+   {
+    "nr": 24,
+    "tijd": "01:49:49"
    }
   ],
   "beeld": "Een rivier met een reeks sluisdeuren achter elkaar.",
@@ -989,5 +1085,24 @@
   "toegevoegd": 23,
   "toepassing": "Bert legt RLVR uit: daardoor werden programmeren, wiskunde, cybersecurity en instructies opvolgen sterk. METR's nieuwe benchmark TH2 meet de time horizon: van 7 minuten (GPT-4o, mei 2024) naar 40 uur (GPT-6 Astra en Opus 5.5, september 2026), een verdubbeling ongeveer elke vier maanden. Maar dat geldt alleen voor werk dat de agent onderweg kan verifiëren.",
   "vraag": "Welk deel van jouw werk heeft een duidelijke 'klopt het?'-toets, en welk deel niet?"
+ },
+ {
+  "id": "wiskunde-code-kenniswerk",
+  "afleveringen": [
+   {
+    "nr": 24,
+    "tijd": "01:46:32"
+   }
+  ],
+  "beeld": "Een getijde dat eerst de hoge rotsen bereikt, daarna het strand en tot slot het hele land.",
+  "denker": "Leopold Aschenbrenner (Situational Awareness LP, Letter 5)",
+  "geverifieerd": true,
+  "kern": "AI-vooruitgang volgt volgens Aschenbrenner een vast patroon: eerst wiskunde, zes tot negen maanden later programmeren, en twaalf tot achttien maanden daarna ander kenniswerk. Elk domein doorloopt dezelfde treden: helpt met stukjes, doet het meeste van een taak, werkt uren zelfstandig, is beter dan de meeste mensen.",
+  "lijn": "technologie",
+  "naam": "Eerst wiskunde, dan code, dan kenniswerk",
+  "spreker": "Bert",
+  "toegevoegd": 24,
+  "toepassing": "Bert bespreekt Aschenbrenners nieuwe beleggersbrief. Wiskunde heeft alle treden doorlopen, programmeren zit aan de top, algemeen kenniswerk is net bij 'uren zelfstandig werken'. Hij voorspelt voor 2027 drie jaar vooruitgang in één jaar, recursieve zelfverbetering en zwermen agents als 'virtuele afdelingen' (HPMA). Bert vindt het verfrissend bullish, maar de conclusie dat vooral Anthropic de waarde vangt arbitrair: het is 60% van Aschenbrenners fonds.",
+  "vraag": "Op welke trede staat AI nu in jouw vakgebied, en wanneer verwacht je de volgende?"
  }
 ]
