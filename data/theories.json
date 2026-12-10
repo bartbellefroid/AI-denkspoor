@@ -62,6 +62,10 @@
    {
     "nr": 24,
     "tijd": "01:13:48"
+   },
+   {
+    "nr": 25,
+    "tijd": "00:47:09"
    }
   ],
   "beeld": "Een brandalarm dat zo vaak zonder reden afgaat dat niemand nog opstaat als het echt brandt.",
@@ -74,6 +78,25 @@
   "toegevoegd": 24,
   "toepassing": "Na de RSA-paniek, aangewakkerd door een 'HOLY SHIT'-blog van Scott Aaronson, een tweet zonder context van een Anthropic-engineer en een reactie van Elon Musk, vindt Bart de communicatie gebrekkig. Bert noemt het 'kwaadaardig': 'je conditioneert bedrijven op: wij roepen paniek, maar het is elke keer niks.' Toch moet iedere organisatie zich voorbereiden op een echte doorbraak in de cryptografie die ze gebruikt.",
   "vraag": "Welke waarschuwing in jouw organisatie wordt inmiddels genegeerd omdat hij te vaak loos bleek?"
+ },
+ {
+  "id": "antwoord-zonder-begrip",
+  "afleveringen": [
+   {
+    "nr": 25,
+    "tijd": "01:19:31"
+   }
+  ],
+  "beeld": "Iemand die het antwoord achterin het boek leest, en daarna nog moet uitzoeken waarom het klopt.",
+  "denker": "Terence Tao; Clay Mathematics Institute",
+  "geverifieerd": true,
+  "kern": "Wetenschap is ingericht rond menselijke beperkingen: vraag, lange verkenning naar begrip, dan het antwoord, dan peer review. Een bewijs leverde vroeger twee dingen op: het antwoord én iemand met diep begrip. AI slaat de verkenning over en levert het antwoord direct. Begrip komt nu achteraf, en de vraag is wie de erkenning verdient: wie de vraag stelt, het model, of wie het als eerste uitlegt.",
+  "lijn": "maatschappij",
+  "naam": "Het antwoord is geen bewijs van begrip meer",
+  "spreker": "Bert",
+  "toegevoegd": 25,
+  "toepassing": "Het Clay Institute keert de prijs voor het AI-bewijs van de Riemann-hypothese nog niet uit: het bewijs moet eerst begrepen en breed geaccepteerd zijn. Terence Tao stelt voor de erkenning te geven aan wie een resultaat als eerste uitlegt. Joscha Bach: binnenkort is het onprofessioneel om géén AI te gebruiken. Bart vraagt zich af of hij of Claude zijn e-ink-dashboard heeft gemaakt; Bert: het idee verdient de erkenning.",
+  "vraag": "Als AI het antwoord levert, waar zit dan jouw bijdrage: in de vraag, de keuze of de uitleg?"
  },
  {
   "id": "asymmetrisch-risico",
@@ -198,6 +221,25 @@
   "vraag": "Welke ongeschreven regel in jouw werk zou je moeten opschrijven voordat een agent het kan overnemen?"
  },
  {
+  "id": "context-lock-in",
+  "afleveringen": [
+   {
+    "nr": 25,
+    "tijd": "00:35:26"
+   }
+  ],
+  "beeld": "Een huisarts die al tien jaar al je geheimen kent, en dan met pensioen gaat.",
+  "denker": "Peter Slagter; Human Context Protocol (Stanford), interoperable context",
+  "geverifieerd": true,
+  "kern": "Zoekmachines wisten wat je zocht, sociale media met wie je omging, maar een AI-assistent weet waarom je doet wat je doet. Hoe meer context je opbouwt, hoe moeilijker overstappen wordt, en hoe gevoeliger die context is als het bedrijf failliet gaat of wordt verkocht. Oplossingsrichtingen: een beroepsgeheim voor AI, een recht op overstappen zoals nummerbehoud, en persoonlijke context die losstaat van de aanbieder.",
+  "lijn": "maatschappij",
+  "naam": "Context-lock-in",
+  "spreker": "Peter",
+  "toegevoegd": 25,
+  "toepassing": "Character.ai ging failliet; in de boedel zit de chatgeschiedenis van 21 miljoen Amerikaanse accounts, waarvan 2,1 miljoen van minderjarigen. 42 procureurs-generaal maken bezwaar. Sam Altman pleitte in 2025 al voor privacy zoals bij een therapeut. Wat je zelf kunt doen: belangrijke resultaten buiten je AI vastleggen, regelmatig exporteren, gevoelige chats verwijderen, of lokaal of versleuteld werken.",
+  "vraag": "Hoeveel van jouw werkcontext zit alleen in één AI-assistent, en wat als die morgen verdwijnt?"
+ },
+ {
   "id": "convergentie-ai-output",
   "afleveringen": [
    {
@@ -306,6 +348,10 @@
    {
     "nr": 24,
     "tijd": "00:50:19"
+   },
+   {
+    "nr": 25,
+    "tijd": "00:44:42"
    }
   ],
   "beeld": "Een hangslot dat iedereen kan dichtklikken, maar dat alleen open gaat met jouw sleutel.",
@@ -363,6 +409,10 @@
    {
     "nr": 24,
     "tijd": "01:07:04"
+   },
+   {
+    "nr": 25,
+    "tijd": "01:14:45"
    }
   ],
   "beeld": "Een snelweg die sneller is dan de binnenweg, maar pas na honderd jaar bouwen open gaat.",
@@ -568,6 +618,25 @@
   "vraag": "Hoeveel 'nieuwe informatie' bevat een gemiddelde klantvraag, en hoeveel is voorspelbaar?"
  },
  {
+  "id": "interne-beheersing-sox",
+  "afleveringen": [
+   {
+    "nr": 25,
+    "tijd": "00:11:17"
+   }
+  ],
+  "beeld": "Een ui: je kunt pas iets zeggen over de kern als de buitenste lagen gezond zijn.",
+  "denker": "Sarbanes-Oxley Act (2002)",
+  "geverifieerd": true,
+  "kern": "Na Enron en WorldCom moeten beursgenoteerde bedrijven in de VS niet alleen kloppende cijfers laten zien, maar ook dat hun interne controles werken. Die zijn gelaagd: eerst controles op het hele bedrijf (bestuur, toon aan de top), dan op IT, en pas dan op de processen en cijfers. Een tekortkoming wordt ingeschaald op kans keer impact; boven de materialiteitsgrens is het een material weakness die openbaar moet.",
+  "lijn": "organisatie",
+  "naam": "Interne beheersing in lagen (SOX)",
+  "spreker": "Bart",
+  "toegevoegd": 25,
+  "toepassing": "Bart, oud-IT-auditor bij PwC, legt uit waarom Nvidia uitstel vroeg voor zijn kwartaalcijfers. De cijfers zelf zijn niet het probleem, maar drie material weaknesses in de bovenste laag: de toon aan de top, het niet melden van relaties (Jensen Huang) en een falende klokkenluidersregeling. 'Zachte' controles op topniveau verworden snel tot een vinkjesexercitie. De beurs reageerde nauwelijks.",
+  "vraag": "Welke 'zachte' controle bovenin jouw organisatie is in de praktijk een vinkje geworden?"
+ },
+ {
   "id": "jevons",
   "afleveringen": [
    {
@@ -719,6 +788,25 @@
   "toegevoegd": 21,
   "toepassing": "Bert legt uit waarom beleggers na de midterms in paniek raakten: AI-bedrijven en neoclouds moeten blijven investeren en zijn afhankelijk van kapitaal. Fondsen met veel geleend geld moesten halsoverkop verkopen. Dat betekent niet dat de bedrijven omvallen, maar het mechanisme kan een correctie uitvergroten.",
   "vraag": "Van welke externe financiering of welk budget is jouw AI-project afhankelijk, en wat gebeurt er als dat krimpt?"
+ },
+ {
+  "id": "ontdekkingen-in-bestaande-data",
+  "afleveringen": [
+   {
+    "nr": 25,
+    "tijd": "01:29:37"
+   }
+  ],
+  "beeld": "Een oude zolder die je met een nieuwe zaklamp nog eens doorzoekt.",
+  "denker": "Observatie Bert Slagter",
+  "geverifieerd": true,
+  "kern": "Steeds slimmere AI kan opnieuw door alles gaan wat mensen al hebben gemaakt: wiskundepapers, wetten, oude software, telescoopbeelden. Met een groter werkgeheugen, meer snelheid en duizenden kopieën tegelijk vindt het fouten en ontdekkingen die er al die tijd al in zaten.",
+  "lijn": "technologie",
+  "naam": "Ontdekkingen die al in de data zitten",
+  "spreker": "Bert",
+  "toegevoegd": 25,
+  "toepassing": "Google DeepMind controleert gepubliceerde wiskundepapers en vindt fouten. Lexifina formaliseerde de Amerikaanse federale wet in Lean en vond tegenstrijdige verwijzingen (juristen: soms is vaagheid de bedoeling). Een student liet Claude zoeken naar een verre dwergplaneet in bestaande telescoopbeelden; na 25.000 mogelijke banen vond het binnen vijf uur een object, dat een MIT-team ook al had gevonden. Het is het spiegelbeeld van mensen die AI-werk controleren.",
+  "vraag": "Welke bestaande dataset in jouw organisatie zou je opnieuw door een AI laten doorzoeken?"
  },
  {
   "id": "overton",
@@ -1085,6 +1173,25 @@
   "toegevoegd": 23,
   "toepassing": "Bert legt RLVR uit: daardoor werden programmeren, wiskunde, cybersecurity en instructies opvolgen sterk. METR's nieuwe benchmark TH2 meet de time horizon: van 7 minuten (GPT-4o, mei 2024) naar 40 uur (GPT-6 Astra en Opus 5.5, september 2026), een verdubbeling ongeveer elke vier maanden. Maar dat geldt alleen voor werk dat de agent onderweg kan verifiëren.",
   "vraag": "Welk deel van jouw werk heeft een duidelijke 'klopt het?'-toets, en welk deel niet?"
+ },
+ {
+  "id": "werkgeheugen",
+  "afleveringen": [
+   {
+    "nr": 25,
+    "tijd": "01:13:44"
+   }
+  ],
+  "beeld": "Een legodoos met honderden soorten steentjes, en een hand die er maar zeven tegelijk kan vasthouden.",
+  "denker": "Vitalik Buterin; werkgeheugen van George Miller (niet genoemd)",
+  "geverifieerd": true,
+  "kern": "Alle algoritmen zijn opgebouwd uit een paar honderd basisbouwstenen. Een mens kan er zo'n vijf tot negen tegelijk in zijn hoofd houden, een AI duizenden. Daarom vindt AI constructies die mensen nooit zagen. Die zijn vaak ingewikkeld en daardoor in de praktijk soms onbruikbaar (galactisch).",
+  "lijn": "logica",
+  "naam": "Zeven plus of min twee bouwstenen",
+  "spreker": "Bert",
+  "toegevoegd": 25,
+  "toepassing": "Bert bespreekt een blog van Vitalik Buterin over het vermenigvuldigingsalgoritme van OpenAI. Het sluit aan bij de topoloog die het AI-bewijs van het vierdimensionale vermoeden van Poincaré bestudeert: 'hoeveel op zichzelf begrijpelijke onderdelen er nodig zijn om het geheel te laten werken.' Bart vult aan: AI is niet alleen slimmer, maar ook sneller, en kan met duizenden tegelijk.",
+  "vraag": "Welk probleem in jouw werk heeft meer losse onderdelen dan jij tegelijk kunt overzien?"
  },
  {
   "id": "wiskunde-code-kenniswerk",

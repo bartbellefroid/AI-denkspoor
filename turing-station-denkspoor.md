@@ -1,6 +1,6 @@
 # Turing Station Denkspoor
 
-Theorieën, wetten en effecten die in de Nederlandse AI-podcast Turing Station (Bart Mol, Bert Slagter en Peter Slagter) worden aangehaald. Stand: 3 december 2026, t/m aflevering 24 (afleveringen 2, 4, 14 en 16-19 nog niet verwerkt).
+Theorieën, wetten en effecten die in de Nederlandse AI-podcast Turing Station (Bart Mol, Bert Slagter en Peter Slagter) worden aangehaald. Stand: 10 december 2026, t/m aflevering 25 (afleveringen 2, 4, 14 en 16-19 nog niet verwerkt).
 
 Bron: transcripts van Turing Station. Stations met "nog niet nagelezen" zijn alleen via een zoekresultaat gevonden.
 
@@ -147,6 +147,20 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Peter werkt het voorbeeld van een kwartaalrapportage uit: niet 'maak een slide deck', maar eerst samen nadenken over het doel, eerdere presentaties en feedback als context meegeven, een specificatie schrijven en pas dan laten uitvoeren. Toets: 'stel dat ik hierover word doorgezaagd, kan ik het uitleggen?' Bart herkent het handboek dat hij bij PwC kreeg toen hij manager werd.
 
 **Denkvraag.** Welke opdracht geef je AI nu in één zin, terwijl je hem eigenlijk als project zou moeten opzetten?
+
+### Interne beheersing in lagen (SOX)
+
+- Denker of bron: Sarbanes-Oxley Act (2002)
+- Afleveringen: #25 (00:11:17)
+- Genoemd door: Bart
+
+**Kern.** Na Enron en WorldCom moeten beursgenoteerde bedrijven in de VS niet alleen kloppende cijfers laten zien, maar ook dat hun interne controles werken. Die zijn gelaagd: eerst controles op het hele bedrijf (bestuur, toon aan de top), dan op IT, en pas dan op de processen en cijfers. Een tekortkoming wordt ingeschaald op kans keer impact; boven de materialiteitsgrens is het een material weakness die openbaar moet.
+
+**Beeld.** Een ui: je kunt pas iets zeggen over de kern als de buitenste lagen gezond zijn.
+
+**In de podcast.** Bart, oud-IT-auditor bij PwC, legt uit waarom Nvidia uitstel vroeg voor zijn kwartaalcijfers. De cijfers zelf zijn niet het probleem, maar drie material weaknesses in de bovenste laag: de toon aan de top, het niet melden van relaties (Jensen Huang) en een falende klokkenluidersregeling. 'Zachte' controles op topniveau verworden snel tot een vinkjesexercitie. De beurs reageerde nauwelijks.
+
+**Denkvraag.** Welke 'zachte' controle bovenin jouw organisatie is in de praktijk een vinkje geworden?
 
 ## Lijn: Maatschappij & arbeid
 
@@ -363,7 +377,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Alarmmoeheid
 
 - Denker of bron: Fabel van de jongen die wolf riep (niet genoemd)
-- Afleveringen: #24 (01:13:48)
+- Afleveringen: #24 (01:13:48), #25 (00:47:09)
 - Genoemd door: Bert en Bart
 
 **Kern.** Wie vaak alarm slaat over iets dat achteraf meevalt, leert mensen het alarm te negeren. Dan wordt een echte waarschuwing later niet meer serieus genomen. Dat het deze keer loos alarm was, betekent niet dat het risico weg is.
@@ -387,6 +401,34 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Bart noemt het als achtergrond van veel AI-mensen in Silicon Valley, en waarschuwt dat het bij FTX uitliep op een faillissement waarbij niets werd gegeven en veel geld verdween. Hij vraagt zich af of zeer rationele, introverte techmensen inschatten hoe de rest van de samenleving reageert op hun communicatie. Leopold Aschenbrenner werkte ook bij het FTX Future Fund.
 
 **Denkvraag.** Waar in jouw werk levert een puur rationele afweging een uitkomst op die mensen niet accepteren?
+
+### Context-lock-in
+
+- Denker of bron: Peter Slagter; Human Context Protocol (Stanford), interoperable context
+- Afleveringen: #25 (00:35:26)
+- Genoemd door: Peter
+
+**Kern.** Zoekmachines wisten wat je zocht, sociale media met wie je omging, maar een AI-assistent weet waarom je doet wat je doet. Hoe meer context je opbouwt, hoe moeilijker overstappen wordt, en hoe gevoeliger die context is als het bedrijf failliet gaat of wordt verkocht. Oplossingsrichtingen: een beroepsgeheim voor AI, een recht op overstappen zoals nummerbehoud, en persoonlijke context die losstaat van de aanbieder.
+
+**Beeld.** Een huisarts die al tien jaar al je geheimen kent, en dan met pensioen gaat.
+
+**In de podcast.** Character.ai ging failliet; in de boedel zit de chatgeschiedenis van 21 miljoen Amerikaanse accounts, waarvan 2,1 miljoen van minderjarigen. 42 procureurs-generaal maken bezwaar. Sam Altman pleitte in 2025 al voor privacy zoals bij een therapeut. Wat je zelf kunt doen: belangrijke resultaten buiten je AI vastleggen, regelmatig exporteren, gevoelige chats verwijderen, of lokaal of versleuteld werken.
+
+**Denkvraag.** Hoeveel van jouw werkcontext zit alleen in één AI-assistent, en wat als die morgen verdwijnt?
+
+### Het antwoord is geen bewijs van begrip meer
+
+- Denker of bron: Terence Tao; Clay Mathematics Institute
+- Afleveringen: #25 (01:19:31)
+- Genoemd door: Bert
+
+**Kern.** Wetenschap is ingericht rond menselijke beperkingen: vraag, lange verkenning naar begrip, dan het antwoord, dan peer review. Een bewijs leverde vroeger twee dingen op: het antwoord én iemand met diep begrip. AI slaat de verkenning over en levert het antwoord direct. Begrip komt nu achteraf, en de vraag is wie de erkenning verdient: wie de vraag stelt, het model, of wie het als eerste uitlegt.
+
+**Beeld.** Iemand die het antwoord achterin het boek leest, en daarna nog moet uitzoeken waarom het klopt.
+
+**In de podcast.** Het Clay Institute keert de prijs voor het AI-bewijs van de Riemann-hypothese nog niet uit: het bewijs moet eerst begrepen en breed geaccepteerd zijn. Terence Tao stelt voor de erkenning te geven aan wie een resultaat als eerste uitlegt. Joscha Bach: binnenkort is het onprofessioneel om géén AI te gebruiken. Bart vraagt zich af of hij of Claude zijn e-ink-dashboard heeft gemaakt; Bert: het idee verdient de erkenning.
+
+**Denkvraag.** Als AI het antwoord levert, waar zit dan jouw bijdrage: in de vraag, de keuze of de uitleg?
 
 ## Lijn: Technologie & tempo
 
@@ -603,7 +645,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Galactisch algoritme
 
 - Denker of bron: Begrip uit de complexiteitstheorie (galactic algorithms)
-- Afleveringen: #24 (01:07:04)
+- Afleveringen: #24 (01:07:04), #25 (01:14:45)
 - Genoemd door: Bert
 
 **Kern.** Een galactisch algoritme schaalt in theorie beter, maar heeft zoveel voorbereidend werk nodig dat het in de praktijk langzamer of onbruikbaar is. Een doorbraak op papier is dus nog geen doorbraak in de echte wereld.
@@ -613,6 +655,20 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Bert: het resultaat van Anthropic op het roosteralgoritme was galactisch, ging over een weinig gebruikt algoritme en vereiste een quantumcomputer die nog niet bestaat. Ook veel van de wiskundedoorbraken van OpenAI waren van dit type. Volgens Bert stond de paniek in geen verhouding tot wat er werkelijk gevonden was.
 
 **Denkvraag.** Welke 'doorbraak' in jouw vakgebied werkt in theorie, maar is in de praktijk (nog) niet te gebruiken?
+
+### Ontdekkingen die al in de data zitten
+
+- Denker of bron: Observatie Bert Slagter
+- Afleveringen: #25 (01:29:37)
+- Genoemd door: Bert
+
+**Kern.** Steeds slimmere AI kan opnieuw door alles gaan wat mensen al hebben gemaakt: wiskundepapers, wetten, oude software, telescoopbeelden. Met een groter werkgeheugen, meer snelheid en duizenden kopieën tegelijk vindt het fouten en ontdekkingen die er al die tijd al in zaten.
+
+**Beeld.** Een oude zolder die je met een nieuwe zaklamp nog eens doorzoekt.
+
+**In de podcast.** Google DeepMind controleert gepubliceerde wiskundepapers en vindt fouten. Lexifina formaliseerde de Amerikaanse federale wet in Lean en vond tegenstrijdige verwijzingen (juristen: soms is vaagheid de bedoeling). Een student liet Claude zoeken naar een verre dwergplaneet in bestaande telescoopbeelden; na 25.000 mogelijke banen vond het binnen vijf uur een object, dat een MIT-team ook al had gevonden. Het is het spiegelbeeld van mensen die AI-werk controleren.
+
+**Denkvraag.** Welke bestaande dataset in jouw organisatie zou je opnieuw door een AI laten doorzoeken?
 
 ## Lijn: Logica & geschiedenis
 
@@ -759,7 +815,7 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 ### Eenrichtingsfunctie: makkelijk heen, moeilijk terug
 
 - Denker of bron: Asymmetrische cryptografie (RSA); Peter Shor (algoritme van Shor)
-- Afleveringen: #24 (00:50:19)
+- Afleveringen: #24 (00:50:19), #25 (00:44:42)
 - Genoemd door: Bert
 
 **Kern.** Asymmetrische cryptografie rust op een wiskundige functie die de ene kant op makkelijk is en de andere kant op extreem veel rekenwerk kost. Bij RSA: twee grote priemgetallen vermenigvuldigen is simpel, het product weer ontbinden niet. Het is geen bewijs dat terugrekenen onmogelijk is, alleen een aanname dat het praktisch onhaalbaar is.
@@ -769,3 +825,17 @@ Suggestie voor een NotebookLM-audio-overzicht: bespreek per lijn de ideeën, leg
 **In de podcast.** Na geruchten dat AI RSA-2048 had gekraakt legt Bert uit hoe het werkt: geheimhouden en bewijzen wie je bent. Door slimme 'getallenzeven' is de effectieve sterkte van RSA-2048 maar 110 bits. Het algoritme van Shor kan het op een (nog niet bestaande) grote quantumcomputer. Anthropic had uiteindelijk niets aan RSA gedaan, maar een zwakte gevonden in een weinig gebruikt, op roosters gebaseerd algoritme.
 
 **Denkvraag.** Op welke 'praktisch onmogelijk'-aanname rust de beveiliging van jouw product, en wat is je plan als die wegvalt?
+
+### Zeven plus of min twee bouwstenen
+
+- Denker of bron: Vitalik Buterin; werkgeheugen van George Miller (niet genoemd)
+- Afleveringen: #25 (01:13:44)
+- Genoemd door: Bert
+
+**Kern.** Alle algoritmen zijn opgebouwd uit een paar honderd basisbouwstenen. Een mens kan er zo'n vijf tot negen tegelijk in zijn hoofd houden, een AI duizenden. Daarom vindt AI constructies die mensen nooit zagen. Die zijn vaak ingewikkeld en daardoor in de praktijk soms onbruikbaar (galactisch).
+
+**Beeld.** Een legodoos met honderden soorten steentjes, en een hand die er maar zeven tegelijk kan vasthouden.
+
+**In de podcast.** Bert bespreekt een blog van Vitalik Buterin over het vermenigvuldigingsalgoritme van OpenAI. Het sluit aan bij de topoloog die het AI-bewijs van het vierdimensionale vermoeden van Poincaré bestudeert: 'hoeveel op zichzelf begrijpelijke onderdelen er nodig zijn om het geheel te laten werken.' Bart vult aan: AI is niet alleen slimmer, maar ook sneller, en kan met duizenden tegelijk.
+
+**Denkvraag.** Welk probleem in jouw werk heeft meer losse onderdelen dan jij tegelijk kunt overzien?
